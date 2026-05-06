@@ -8,7 +8,7 @@
 <h3 align="center">TypeScript-first, RFC 9535-compliant JSONPath query engine.</h3>
 <br/>
 
-JSONPath is a small query language for JSON, in the same spirit as XPath for XML or CSS selectors for the DOM. `jsonpath-engine` implements [RFC 9535](https://www.rfc-editor.org/rfc/rfc9535), the IETF standard that defines JSONPath's syntax, semantics, and well-typedness rules.
+JSONPath is a small query language for JSON, in the same spirit as XPath for XML or CSS selectors for the DOM. `jsonpath-engine` implements [RFC 9535 (Query Expressions for JSON)](https://www.rfc-editor.org/rfc/rfc9535), the IETF standard that defines JSONPath's syntax, semantics, and well-typedness rules.
 
 ## Installation
 
