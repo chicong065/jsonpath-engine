@@ -1,0 +1,79 @@
+{
+  "name": "jsonpath-engine",
+  "version": "1.0.0",
+  "description": "TypeScript-first, RFC 9535-compliant JSONPath query engine.",
+  "keywords": [
+    "filter",
+    "ietf",
+    "json",
+    "jsonpath",
+    "query",
+    "rfc-9535",
+    "rfc9535",
+    "typescript"
+  ],
+  "homepage": "https://github.com/chicong065/jsonpath-engine#readme",
+  "bugs": {
+    "url": "https://github.com/chicong065/jsonpath-engine/issues"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Cong Nguyen",
+    "url": "https://github.com/chicong065"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chicong065/jsonpath-engine.git"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "type": "module",
+  "sideEffects": [
+    "./dist/standard-functions.*"
+  ],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "tsdown",
+    "coverage": "vitest run --coverage",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check",
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix",
+    "prepublishOnly": "pnpm build && pnpm test",
+    "sync-cts": "tsx scripts/sync-cts.ts",
+    "test": "vitest run",
+    "test:compliance": "vitest run tests/compliance",
+    "test:integration": "vitest run tests/integration",
+    "test:unit": "vitest run tests/unit",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "@vitest/coverage-v8": "^2.1.0",
+    "expect-type": "^1.0.0",
+    "lefthook": "^1.7.0",
+    "oxfmt": "^0.47.0",
+    "oxlint": "^0.13.0",
+    "tsdown": "^0.21.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

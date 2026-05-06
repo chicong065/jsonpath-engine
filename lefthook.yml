@@ -1,0 +1,13 @@
+pre-commit:
+  parallel: true
+  commands:
+    typecheck:
+      run: pnpm typecheck
+    lint:
+      glob: '{src,tests,scripts}/**/*.ts'
+      run: pnpm exec oxlint -c oxlint.json {staged_files}
+    format:
+      glob: '{src,tests,scripts}/**/*.ts'
+      run: pnpm exec oxfmt -c oxfmt.json --check {staged_files}
+    test-unit:
+      run: pnpm test:unit
