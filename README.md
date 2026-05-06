@@ -1,6 +1,15 @@
-# jsonpath-engine
-
-TypeScript-first, RFC 9535-compliant JSONPath query engine.
+<p align="center">
+   <a href="https://vite.dev" target="_blank" rel="noopener noreferrer">
+      <picture >
+         <img alt="vite logo" src="assets/logo.svg" height="60">
+      </picture>
+   </a>
+</p>
+<h2 align="center">JSONPath Engine</h2>
+<h4 align="center">
+   TypeScript-first, RFC 9535-compliant JSONPath query engine.
+</h4>
+<br/>
 
 JSONPath is a small query language for JSON, in the same spirit as XPath for XML or CSS selectors for the DOM. `jsonpath-engine` implements [RFC 9535](https://www.rfc-editor.org/rfc/rfc9535), the IETF standard that defines JSONPath's syntax, semantics, and well-typedness rules.
 
